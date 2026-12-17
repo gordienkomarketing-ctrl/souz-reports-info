@@ -1,0 +1,17 @@
+*{box-sizing:border-box}
+body{margin:0;color:#1b2825;background:#fff;font:17px/1.58 system-ui,sans-serif}
+header,footer{background:#f3f6f5}
+header{border-top:5px solid #e8ba1e}
+.wrap,main{max-width:780px;padding:24px;margin:auto}
+header .wrap,footer .wrap,nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+a{color:#00604f;text-underline-offset:3px}
+nav,footer{font-size:15px}
+.brand{font-weight:750;color:#132c27;text-decoration:none}
+[aria-current]{color:#1b2825;font-weight:650}
+main{padding-block:46px 62px}
+h1,h2{line-height:1.2;text-wrap:balance}
+h1{font-size:32px;margin:0 0 24px;overflow-wrap:anywhere}
+h2{font-size:21px;margin:32px 0 12px}
+p{margin:0 0 16px}
+.lead{font-size:20px}
+@media(max-width:520px){.wrap,main{padding:20px 16px}h1{font-size:24px}nav{justify-content:flex-start;column-gap:13px}}
